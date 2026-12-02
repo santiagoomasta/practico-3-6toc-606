@@ -1,6 +1,6 @@
-//Nombre y Apellido:
-//Curso: 
-//Grupo
+//Nombre y Apellido:santiago omasta
+//Curso: 6toc
+//Grupo:606
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
 
