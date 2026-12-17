@@ -17,13 +17,13 @@ const nombresEstudiantes = ['Martin', 'Antonio', 'Sara', 'Samuel'];
 function devolverUltimoElemento(array) {
   // Devuelve el último elemento de un array
   // Tu código:
-  return array[3]
+  return array[array.length-1]
 }
 
 function obtenerLargoDelArray(array) {
   // Devuelve el largo de un array
   // Tu código:
-  return array.lenght;
+  return array.length;
 }
 
 function incrementarPorUno(array) {
